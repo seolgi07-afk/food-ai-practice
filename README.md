@@ -1,0 +1,2 @@
+# food-ai-practice
+Colab 노트북과 실습 파일을 GitHub Repository에 정리하고 업로드하는 방법을 익히기 위함
